@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Belajar Bootstrap 5 Dasar</title>
+  
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Bootstrap 5 Course</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div id="navmenu" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="#intro" class="nav-link">Pendahuluan</a></li>
+          <li class="nav-item"><a href="#grid" class="nav-link">Grid System</a></li>
+          <li class="nav-item"><a href="#komponen" class="nav-link">Komponen</a></li>
+          <li class="nav-item"><a href="#latihan" class="nav-link">Latihan</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-white text-center py-5 shadow-sm">
+    <div class="container">
+      <h1 class="fw-bold">Belajar Bootstrap 5 Dasar</h1>
+      <p class="lead text-muted">Framework CSS populer untuk membuat website responsif dan modern.</p>
+      <a href="#intro" class="btn btn-primary btn-lg mt-3">Mulai Belajar</a>
+    </div>
+  </section>
+
+  <!-- Pendahuluan -->
+  <section id="intro" class="container my-5">
+    <h2 class="fw-bold mb-3">Apa itu Bootstrap?</h2>
+    <p>Bootstrap adalah framework CSS dan JavaScript untuk membangun tampilan web yang <strong>cepat, rapi, dan responsif</strong>. Dengan Bootstrap, kamu tidak perlu menulis CSS dari nol.</p>
+
+    <div class="alert alert-info mt-3">
+      <i class="fas fa-lightbulb me-2"></i> 
+      Bootstrap digunakan oleh banyak website besar seperti <strong>Spotify, Newsweek, dan LinkedIn</strong>.
+    </div>
+
+    <h5 class="mt-4">Cara Menggunakan Bootstrap (via CDN):</h5>
+<pre class="bg-dark text-white p-3 rounded"><code>&lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+</code></pre>
+  </section>
+
+  <!-- Grid System -->
+  <section id="grid" class="bg-white py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-3">Sistem Grid</h2>
+      <p>Bootstrap menggunakan sistem <strong>grid 12 kolom</strong> untuk mengatur tata letak halaman. Contoh dasar:</p>
+
+<pre class="bg-dark text-white p-3 rounded"><code>&lt;div class="container"&gt;
+  &lt;div class="row"&gt;
+    &lt;div class="col-8"&gt;Kolom Kiri&lt;/div&gt;
+    &lt;div class="col-4"&gt;Kolom Kanan&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+
+      <div class="row text-center mt-4">
+        <div class="col-md-8 bg-primary text-white py-3">Kolom 8</div>
+        <div class="col-md-4 bg-success text-white py-3">Kolom 4</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section Baru dengan 3 Card -->
+  <section class="container my-5">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+            <div class="card text-center" style="width: 100%;">
+                <img src="data:image/webp;base64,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" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Card title 1</h5>
+                    <p class="card-text">Some quick example text...</p>
+                    <a href="#" class="btn btn-primary text-center">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card text-center" style="width: 100%;">
+                <img src="data:image/webp;base64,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" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Card title 2</h5>
+                    <p class="card-text">Some quick example text...</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card text-center style="width: 100%;">
+                <img src="data:image/webp;base64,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" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Card title 3</h5>
+                    <p class="card-text">Some quick example text...</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+      </div>
+</section>
+
+  <!-- Grid System 9:3 -->
+<section class="container my-5">
+    <h2>Konten Utama dan Sidebar</h2>
+    <div class="row">
+
+        <div class="col-12 col-md-9">
+            <div class="p-3 border bg-light">
+                ### Konten Utama (9 Kolom)
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis illum quos voluptatum nostrum qui vel. Veniam, temporibus? Voluptatem iste ipsa asperiores explicabo aspernatur molestias debitis accusantium possimus. Possimus, odio ab!</p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-3">
+            <div class="p-3 border bg-light">
+                ### Sidebar (3 Kolom)
+                <p>Area ini biasanya berisi tautan navigasi, iklan, atau informasi pendukung lainnya. Kolom ini akan berada di bawah Konten Utama di layar ponsel, dan 3 kolom di layar tablet ke atas (col-md-3).</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+  <!-- Komponen Bootstrap -->
+  <section id="komponen" class="container my-5">
+    <h2 class="fw-bold mb-3">Komponen Populer Bootstrap</h2>
+    <p>Berikut beberapa komponen Bootstrap yang sering digunakan di website modern:</p>
+
+    <div class="row g-4 mt-4">
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <div class="card-body text-center">
+            <i class="fas fa-bars fa-2x text-primary mb-3"></i>
+            <h5>Navbar</h5>
+            <p class="text-muted">Navigasi atas responsif, mendukung dropdown dan collapse di mobile.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <div class="card-body text-center">
+            <i class="fas fa-clone fa-2x text-primary mb-3"></i>
+            <h5>Card</h5>
+            <p class="text-muted">Menampilkan konten seperti berita, produk, atau artikel dengan rapi.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <div class="card-body text-center">
+            <i class="fas fa-images fa-2x text-primary mb-3"></i>
+            <h5>Carousel</h5>
+            <p class="text-muted">Membuat slideshow gambar dengan kontrol dan animasi otomatis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latihan -->
+  <section id="latihan" class="bg-light py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-center">Latihan Mahasiswa</h2>
+      <ol class="list-group list-group-numbered">
+        <li class="list-group-item">Ubah warna tema navbar menjadi <code>bg-dark</code>.</li>
+        <li class="list-group-item">Tambahkan satu section baru berisi tiga card sejajar.</li>
+        <li class="list-group-item">Gunakan grid 9:3 untuk membagi konten utama dan sidebar.</li>
+        <li class="list-group-item">Tambahkan modal Bootstrap untuk menampilkan “Tentang Kami”.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white text-center py-3">
+    <p class="mb-0">© 2025 Materi Pembelajaran Bootstrap 5 | Dibuat untuk Mahasiswa</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
